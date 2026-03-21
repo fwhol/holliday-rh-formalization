@@ -79,4 +79,4 @@ This project merges abstract mathematics with strict software engineering. Pleas
 * **CI/CD Enforcement:** All Lean 4 Pull Requests are automatically compiled by GitHub Actions. If the math doesn't compile, the PR cannot be merged.
 * **Dual Review:** Functional analysis modifications require approval from both a Formal Verification Engineer and an Analytic Number Theorist.
 
-**Project Lead:** Mathematical Peer Review Group
+**Project Lead:** Frank W. Holliday
